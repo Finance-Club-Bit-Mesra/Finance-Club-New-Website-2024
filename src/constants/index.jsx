@@ -2,7 +2,7 @@ import finstreet from "../assets/events/finstreet.jpg";
 import stalkthestock from "../assets/events/StalkTheStock.jpg";
 import behindthestump from "../assets/events/behindthestumps.jpg";
 import enigma from "../assets/events/enigma.jpg";
-import bit from "../assets/events/adquest.jpg";
+//import bit from "../assets/events/adquest.jpg";
 import dosa from "../assets/DOSA.jpg";
 
 import anand from "../assets/Teamfc/Facadvisor.webp";
@@ -19,7 +19,7 @@ import shubhR from "../assets/Teamfc/Shubh_Raj.jpg";
 import tashi from "../assets/Teamfc/Tashi.png";
 import sudhanshu from "../assets/Teamfc/Sudhanshu.jpg";
 import abinavP from "../assets/Teamfc/.webp";
-import sarthakJ from "../assets/Teamfc/.webp";
+import sarthakG from "../assets/Teamfc/.webp";
 import nipunG from "../assets/Teamfc/.webp";
 import anshuK from "../assets/Teamfc/.jpg";
 import adwitA from "../assets/Teamfc/.webp";
@@ -30,6 +30,21 @@ import aditiS from "../assets/Teamfc/.webp";
 import gurkiratS from "../assets/Teamfc/.webp";
 import uditanshuK from "../assets/Teamfc/.webp";
 import sumitR from "../assets/Teamfc/.webp";
+import pranabK from "../assets/Teamfc/.jpg";
+import anshikaG from "../assets/Teamfc/.jpg";
+import kanakA from "../assets/Teamfc/.jpg";
+import anandS from "../assets/Teamfc/.jpg";
+import anshumanK from "../assets/Teamfc/.jpg";
+import ayushmaanS from "../assets/Teamfc/.jpg";
+import vedantP from "../assets/Teamfc/.jpg";
+import vedS from "../assets/Teamfc/.jpg";
+import arjunK from "../assets/Teamfc/.jpg";
+import rishuK from "../assets/Teamfc/.jpg";
+import qamareenF from "../assets/Teamfc/.jpg";
+import akshit from "../assets/Teamfc/.jpg";
+import dikshitaP from "../assets/Teamfc/.jpg";
+import pranavP from "../assets/Teamfc/.jpg";
+import anshuKT from "../assets/Teamfc/.jpg";
 
 export const teamData = [
   {
@@ -91,113 +106,113 @@ export const teamData = [
         name: "Abhinav Pandey",
         position: "General Secretary",
         image: abhinavP,
+        linkedin: "https://www.linkedin.com/in/abhinav-pandey-93b4012b9/",
+        instagram: "https://www.instagram.com/autistic.abhi05?fqnt=OG93anphMWh5MmRv",
+      },
+       {
+        name: "Sarthak Gaware",
+        position: "General Secretary",
+        image: sarthakG,
+        linkedin: "https://www.linkedin.com/in/sarthak-gaware-76385927b/",
+        instagram: "https://www.instagram.com/sarthak_gaware2006?hvrq=MXVlMmthNDVkcW8xdA==",
+      },
+       {
+        name: "Nipun Giyal",
+        position: "Joint Secretary",
+        image: nipunG,
+        linkedin: "",
+        instagram: "https://www.instagram.com/nipun_gl?avpt=MWlqNDFmbHpmODhtaA==",
+      },
+       {
+        name: "Anshu Kumar",
+        position: "Joint Secretary",
+        image: anshuK,
+        linkedin: "",
+        instagram: "https://www.instagram.com/ronny_18th?cnvx=MXg5enN4djlob2t3MQ==",
+      },
+       {
+        name: "Adwit Aum",
+        position: "Treasurer",
+        image: adwitA,
+        linkedin: "https://www.linkedin.com/in/adwitaum/",
+        instagram: "https://www.instagram.com/adwitaum?dmpr=NGhvOTNkNHpxb2N2",
+      },
+       {
+        name: "Tirth Patel",
+        position: "Treasurer",
+        image: tirthP,
+        linkedin: "https://www.linkedin.com/in/tirthp1356/",
+        instagram: "https://www.instagram.com/tirth.p1?lqvp=MWRzNmJlNzAxemNsaw==",
+      },
+       {
+        name: "Rishit Kulshrestha",
+        position: "Joint Treasurer",
+        image: rishitK,
+        linkedin: "https://www.linkedin.com/in/rishitk/",
+        instagram: "",
+      },
+       {
+        name: "Avni Kalawatia",
+        position: "Joint Treasurer",
+        image: avniK,
+        linkedin: "https://www.linkedin.com/in/avni-kalawatia-310800316/",
+        instagram: "https://www.instagram.com/avnikalawatia?evlk=MWo3YTFlcHg0c3g4bg==",
+      },
+      {
+        name: "Aditi Sinha",
+        position: "Operations Director",
+        image: aditiS,
         linkedin: "",
         instagram: "",
       },
-
-
-
-
-
-      
       {
-        name: "Gourab Mahato",
-        position: "Joint President",
-        image: gourab,
-      },
-      {
-        name: "Aditi Dey",
-        position: "Vice President",
-        image: aditi,
-        facebook: "https://www.facebook.com/profile.php?id=100075476906773",
-        instagram: "https://www.instagram.com/warishpratap/",
-        linkedin: "https://www.linkedin.com/in/warish-pratap-sinha-45a61a229/",
-      },
-      {
-        name: "Harsh Singh",
-        position: "Vice President",
-        image: harsh,
-        linkedin: "https://www.linkedin.com/in/harsh-singh-a7b490255/",
-        instagram: "https://www.instagram.com/with_harshsingh/",
-      },
-      {
-        name: "Rishabh Sinha",
-        position: "Vice President",
-        image: rishabh,
-        linkedin: "https://www.linkedin.com/in/rishabh-sinha-94347a25a/",
-      },
-      {
-        name: "Deepak Pradhan",
-        position: "Vice President",
-        image: deepak,
-      },
-    
-      {
-        name: "Abhinav Anand",
-        position: "Director",
-        image: abhinav,
-        instagram: "https://www.instagram.com/abhinav_ai333/",
-      },
-     
-     
-      {
-        name: "Vaibhav Bahal",
+        name: "Gurkirat Singh",
         position: "Trading & Investment Director",
-        image: vaibhavB,
-        linkedin: "https://www.linkedin.com/in/vaibhav-bahal-24031b32b/",
-        instagram: "https://www.instagram.com/vaibhavbahal_/",
-      },
-    
-      {
-        name: "Rakshit Jha",
-        position: "Joint Treasurer",
-        image: rakshitJ,
-        linkedin: "https://www.linkedin.com/in/rakshit-jha-7a75382a6/",
+        image: gurkiratS,
+        linkedin: "https://www.linkedin.com/in/gurkirat-singh-b3a065267/",
+        instagram: "https://www.instagram.com/gurkirat_singh_79799?dmpr=djBjNjlmODNmMzYy",
       },
       {
-        name: "Shreya",
-        position: "Joint Treasurer",
-        image: shreya,
+        name: "Uditanshu Kumar",
+        position: "Logistics Director",
+        image: uditanshuK,
+        linkedin: "https://www.linkedin.com/in/uditanshu-kumar-2b091227a/",
+        instagram: "https://www.instagram.com/uditanshu03?bqrl=MXd5NzljbzR5NTFkZQ==",
       },
       {
-        name: "Ashish Ranjan",
+        name: "Sumit Rathode",
+        position: "Sponsership Director",
+        image: sumitR,
+        linkedin: "https://www.linkedin.com/in/sumit-rathore-ab1183305/",
+        instagram: "https://www.instagram.com/sumit_rathore0808?jplx=MXZ3ZmduZnRmZm91eQ==",
+      },
+     {
+        name: "Akshit",
         position: "Executive Member",
-        image: Ashish,
-        linkedin: "https://www.linkedin.com/in/ashish-ranjan-b39b45298/",
+        image: akshit,
+        linkedin: "https://www.linkedin.com/in/akshit-punia-00152b33b/",
+        instagram: "https://www.instagram.com/_akshit09_?gwpx=MWJnd3N2ajlpd3h3cw==",
       },
-      {
-        name: "Hardik",
+   {
+        name: "Dikshita Patra",
         position: "Executive Member",
-        image: hardik,
-        linkedin: "https://www.linkedin.com/in/hardik-khalkho-16a19a2a8/",
+        image: dikshitaP,
+        linkedin: "https://www.linkedin.com/in/dixa-p/",
+        instagram: "",
       },
-      {
-        name: "Rahul Bharti",
+   {
+        name: "Pranav Priyadarshi",
         position: "Executive Member",
-        image: rahulB,
-        linkedin: "https://www.linkedin.com/in/rahul-bharti-757173276/",
+        image: pravanP,
+        linkedin: "https://www.linkedin.com/in/pranav0997/",
+        instagram: "",
       },
-      {
-        name: "Nihal Srivastava",
-        position: "PG Executive Member",
-        image: nihal,
-        linkedin: "https://www.linkedin.com/in/nihal-srivastava-a63060167/",
-      },
-      {
-        name: "Shirish Mishra",
-        position: "PG Executive Member",
-        image: shirish,
-      },
-      {
-        name: "Gautam Kumar",
-        position: "PG Executive Member",
-        image: gautam,
-        linkedin: "https://www.linkedin.com/in/gautam-kumar-075b39224/",
-      },
-      {
-        name: "Shrishti Tiwari",
-        position: "PG Executive Member",
-        image: Srishti,
+   {
+        name: "Anshu Kumar Tiwari",
+        position: "Executive Member",
+        image: ashuKT,
+        linkedin: "",
+        instagram: "",
       },
     ],
   },
@@ -208,13 +223,23 @@ export const teamData = [
         name: "Shubh Raj",
         position: "Web Head",
         image: shubhR,
+        linkedin: "https://www.linkedin.com/in/shubhraj62/",
+        instagram: "https://www.instagram.com/shubh.raj62?lqvp=djJ4b3QxaGQ0Y3py",
       },
       {
-        name: "Vaibhav Raj",
-        position: "Web Master",
-        image: vaibhavR,
+        name: "Ved Sharama",
+        position: "Web/ML Lead",
+        image: vedS,
+        linkedin: "https://www.linkedin.com/in/ved-sharma-a98a4832b/",
+        instagram: "",
       },
-    
+      {
+        name: "Arjun Kumar",
+        position: "Web/ML Lead",
+        image: arjunK,
+        linkedin: "https://www.linkedin.com/in/arjun-kumar-39609133b/",
+        instagram: "https://www.instagram.com/arjunaditya6800?avpt=YzdwdWdta2M2dXM1",
+      },
     ],
   },
   {
@@ -227,12 +252,6 @@ export const teamData = [
         instagram: "https://www.instagram.com/shrishti__3304/",
         linkedin: "https://www.linkedin.com/in/shrishti-mishra-05454b31a/",
       },
-      {
-        name: "Harish Roy",
-        position: "Content Lead",
-        image: HarishR,
-        instagram: "https://www.instagram.com/harishroyroy/",
-      },
     ],
   },
   {
@@ -242,19 +261,22 @@ export const teamData = [
         name: "Sudhanshu Kumar",
         position: "Event Head",
         image: sudhanshu,
+        linkedin: "https://www.linkedin.com/in/sudhanshu-kumar-a3ba18281/",
         instagram: "https://www.instagram.com/k_sudhanshu04/",
       },
       {
-        name: "Aditya Agarwal",
+        name: "Ayushmaan Sinha",
         position: "Outreach Lead",
-        image: aditya,
-        instagram: "https://www.instagram.com/adiagarwal_2905/",
+        image: ayushmaanS,
+        linkedin: "https://www.linkedin.com/in/ayushman-sinha-331b60299/",
+        instagram: "https://www.instagram.com/ayushmansinha2.42?jplx=MTcyMHN2eWczcDk4aA==",
       },
       {
-        name: "Daksh Kweera",
+        name: "Vedant Pasari",
         position: "Outreach Lead",
-        image: Daksh,
-        linkedin: "https://www.linkedin.com/in/daksh-kweera-2008aa289/",
+        image: vedantP,
+        linkedin: "https://www.linkedin.com/in/vedant-pasari-505113318/",
+        instagram: "https://www.instagram.com/vedant.pasari?gwpx=Z21lbTJpcGRwMDcw",
       },
     ],
   },
@@ -265,19 +287,8 @@ export const teamData = [
         name: "Sudhanshu Kumar",
         position: "Event Head",
         image: sudhanshu,
+        linkedin: "https://www.linkedin.com/in/sudhanshu-kumar-a3ba18281/",
         instagram: "https://www.instagram.com/k_sudhanshu04/",
-      },
-      {
-        name: "Harsh Raj",
-        position: "Sponsorship Lead",
-        image: harshR,
-        instagram: "https://www.instagram.com/_harshrj/",
-      },
-      {
-        name: "Rakshit Kumar",
-        position: "Sponsorship Lead",
-        image: rakshitK,
-        linkedin: "https://www.linkedin.com/in/rakshit-kumar-9979b1292/",
       },
     ],
   },
@@ -288,7 +299,23 @@ export const teamData = [
         name: "Himanshu Kumar",
         position: "Design Head",
         image: himanshu,
+        linkedin: "",
+        instagram: "https://www.instagram.com/btw_himanshu7?knvt=MXR3cmtwbHhuNzBvYQ==",
       },
+      {
+        name: "Kanak Arya",
+        position: "Design Lead",
+        image: kanakA,
+        linkedin: "https://www.linkedin.com/in/kanakarya14/",
+        instagram: "https://www.instagram.com/kanakarya_14?knvt=YzNpazMzcmR2bG44",
+      },  
+       {
+        name: "Anand Shivam",
+        position: "Design Lead",
+        image: anandS,
+        linkedin: "https://www.linkedin.com/in/anand-shivam-387aa0303/",
+        instagram: "https://www.instagram.com/iq.anand?knvt=dWZtMHB3dm02bmlx",
+      },  
     ],
   },
   {
@@ -300,19 +327,7 @@ export const teamData = [
         image: tashi,
         instagram: "https://www.instagram.com/tashi_nayak/",
         linkedin: "https://www.linkedin.com/in/tashi-900227301/",
-      },
-      {
-        name: "Harsh Verma",
-        position: "Media Head",
-        image: harshV,
-      },
-      {
-        name: "Sneha Mukherjee",
-        position: "Social Media Lead",
-        image: sneha,
-        linkedin: "https://www.linkedin.com/in/sneha-mukherjeee/",
-      },
-    
+      },   
     ],
   },
   {
@@ -325,14 +340,52 @@ export const teamData = [
         linkedin: "https://www.linkedin.com/in/shruti-kumari-627198298/",
         instagram: "https://www.instagram.com/oddly_typical/",
       },
-      {
-        name: "Rahul Kumar",
+       {
+        name: "Pranab Kumar",
         position: "Event Lead",
-        linkedin: "https://www.linkedin.com/in/rahul-kumar-2297ba2a8/",
-        image: rahulK,
+        image: pranabK,
+        instagram: "https://www.instagram.com/_anshika__89?lqvp=NHIyNm56czJuaDk2",
+      },
+        {
+        name: "Anshika Gandhi",
+        position: "Event Lead",
+        image: aknshikaG,
+        linkedin: "https://www.linkedin.com/in/anshika-gandhi-439a9a270/:,
+        instagram: "https://www.instagram.com/_anshika__89?lqvp=NHIyNm56czJuaDk2",
       },
     ],
   },
+    {
+    title: "Social Media Team",
+    members: [
+      {
+        name: "Rishu Kumar",
+        position: "Event Lead",
+        image: rishuK,
+        linkedin: "https://www.linkedin.com/in/rishu-kumar-ai/",
+        instagram: "https://www.instagram.com/rishukragg?cnvx=M3MzOTBxbHM5ZDg2",
+      },
+       {
+        name: "qamareen Fatima",
+        position: "Event Lead",
+        image: qamareenF,
+        linkedin: "https://www.linkedin.com/in/qamareen-fatima/",
+        instagram: "https://www.instagram.com/qammy._.fatima?cnvx=bmMzaWg0NWxiOXJx",
+      },
+    ],
+   },
+   {
+    title: "Video Team",
+    members: [
+      {
+        name: "Kumar Anshuman",
+        position: "Event Lead",
+        image: anshumanK,
+        linkedin: "https://www.linkedin.com/in/anshuman-choudhary-7851a8350/",
+        instagram: "https://www.instagram.com/_anshuman_choudhary?dmpr=MTJ1Njd1cTJrd3J3eg==",
+      },
+      ],
+   },
 ];
 
 export const TESTIMONIALS = {
@@ -351,38 +404,38 @@ export const TESTIMONIALS = {
     },
     {
       text: "Basking in the privilege and fulfilling the strenuous responsibility of the Vice President of one of the fastest-growing clubs in the history of BIT MESRA has been an enigmatic yet enjoyable journey. We have grown from a handful of finance aficionados to around 90 very talented BITians, inducted after a grilling recruitment process with a selection rate of less than 30%.",
-      imageSrc: harsh,
-      name: "Harsh Singh",
+      imageSrc: priyanka,
+      name: "Priiyanka Singh",
       username: "Vice President",
     },
     {
-      text: "Being a part of Finance Club BIT Mesra helped me grow in my academic and professional career. Whether it be projects at college or management at companies, Finance Club helped me think quantitatively and manage things effectively.",
-      imageSrc: gourab,
-      name: "Gourab Mahato",
-      username: "Joint President",
-    },
-    {
       text: "If you are a finance enthusiast, this place is the best way to meet other like-minded people. In my opinion, this organization is an accurate mix of fun, knowledge, and finance. There’s an ocean of good events and webinars that can be a great source of information.",
-      imageSrc: aditi,
-      name: "Aditi Dey",
+      imageSrc: samyak,
+      name: "Samyak Jain",
       username: "Vice President",
     },
     {
       text: "As Vice President, I had the privilege of leading a high-performing team of 45 members at BIT Mesra. Through strategic planning and execution of events, we consistently exceeded our goals, fostering a culture of collaboration, innovation, and teamwork.",
-      imageSrc: rishabh,
-      name: "Rishabh Sinha",
+      imageSrc: pratik,
+      name: "Pratik Singh",
       username: "Vice President",
+    },
+     {
+      text: "The finance club has allowed me to level my game professionally and personally. It has provided me invaluable experiences in team management, strategic planning, and networking with industry professionals, opening up numerous career opportunities.",
+      imageSrc: yash,
+      name: "Yash Paliwal",
+      username: "Joint President",
     },
     {
       text: "The finance club has allowed me to level my game professionally and personally. It has provided me invaluable experiences in team management, strategic planning, and networking with industry professionals, opening up numerous career opportunities.",
-      imageSrc: prachi,
-      name: "Prachi",
+      imageSrc: puskar,
+      name: "Pushkar Kumar",
       username: "Joint President",
     },
     {
       text: "As the president of the Finance Club, it was my greatest honor to manage a team of 100+ members. The solidarity between every member of the association is something we are really proud of. Finance Club is a tremendous catalyst for students building strong finance knowledge.",
-      imageSrc: ronit,
-      name: "Ronit Jain",
+      imageSrc: piyush,
+      name: "Piyush Pratap Singh",
       username: "President",
     },
   ],
@@ -451,22 +504,21 @@ export const CONTACT_DATA = {
       number: "+919835127919",
     },
     {
-      name: "Ronit Jain",
+      name: "Piyush Pratap Singh",
       designation: "President",
-      number: "+919340683467",
+      number: "+91 81209 45887",
     },
     {
-      name: "Prachi",
+      name: "Pushkar Kumar",
       designation: "Joint President",
-      number: "+917717779313",
+      number: "+91 88246 10341",
     },
-    {
-      name: "Gourab Mahato",
+     {
+      name: "Yash Paliwal",
       designation: "Joint President",
-      number: "+919091621008",
+      number: "+91 73900 39996",
     },
-  ],
-
+    
   email: "financeclub@bitmesra.ac.in",
   formFields: [
     { type: "text", name: "Name", placeholder: "Your Name" },
