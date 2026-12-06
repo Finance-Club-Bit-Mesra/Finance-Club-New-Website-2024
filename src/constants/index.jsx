@@ -98,7 +98,7 @@ export const teamData = [
         {
         name: "Pratik Singh",
         position: "Vice President",
-        image: Pratik,
+        image: pratik,
         linkedin: "https://www.linkedin.com/in/pratik-singh-bb3859316/",
         instagram: "https://www.instagram.com/_pratik_singh_31/",
       },
@@ -203,14 +203,14 @@ export const teamData = [
    {
         name: "Pranav Priyadarshi",
         position: "Executive Member",
-        image: pravanP,
+        image: pranavP,
         linkedin: "https://www.linkedin.com/in/pranav0997/",
         instagram: "",
       },
    {
         name: "Anshu Kumar Tiwari",
         position: "Executive Member",
-        image: ashuKT,
+        image: anshuKT,
         linkedin: "",
         instagram: "",
       },
@@ -248,7 +248,7 @@ export const teamData = [
       {
         name: "Shrishti Mishra",
         position: "Content Head",
-        image: ShrishtiM,
+        image: shrishtiM,
         instagram: "https://www.instagram.com/shrishti__3304/",
         linkedin: "https://www.linkedin.com/in/shrishti-mishra-05454b31a/",
       },
@@ -349,8 +349,8 @@ export const teamData = [
         {
         name: "Anshika Gandhi",
         position: "Event Lead",
-        image: aknshikaG,
-        linkedin: "https://www.linkedin.com/in/anshika-gandhi-439a9a270/:,
+        image: anshikaG,
+        linkedin: "https://www.linkedin.com/in/anshika-gandhi-439a9a270/":,
         instagram: "https://www.instagram.com/_anshika__89?lqvp=NHIyNm56czJuaDk2",
       },
     ],
@@ -428,7 +428,7 @@ export const TESTIMONIALS = {
     },
     {
       text: "The finance club has allowed me to level my game professionally and personally. It has provided me invaluable experiences in team management, strategic planning, and networking with industry professionals, opening up numerous career opportunities.",
-      imageSrc: puskar,
+      imageSrc: pushkar,
       name: "Pushkar Kumar",
       username: "Joint President",
     },
@@ -506,17 +506,17 @@ export const CONTACT_DATA = {
     {
       name: "Piyush Pratap Singh",
       designation: "President",
-      number: "+91 81209 45887",
+      number: "+918120945887",
     },
     {
       name: "Pushkar Kumar",
       designation: "Joint President",
-      number: "+91 88246 10341",
+      number: "+918824610341",
     },
      {
       name: "Yash Paliwal",
       designation: "Joint President",
-      number: "+91 73900 39996",
+      number: "+917390039996",
     },
     
   email: "financeclub@bitmesra.ac.in",
