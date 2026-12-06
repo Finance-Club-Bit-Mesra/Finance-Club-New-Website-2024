@@ -18,7 +18,7 @@ import shruti from "../assets/Teamfc/Shruti_Kumari.jpg";
 import shubhR from "../assets/Teamfc/Shubh_Raj.jpg";
 import tashi from "../assets/Teamfc/Tashi.png";
 import sudhanshu from "../assets/Teamfc/Sudhanshu.jpg";
-import abinavP from "../assets/Teamfc/.webp";
+import abhinavP from "../assets/Teamfc/.webp";
 import sarthakG from "../assets/Teamfc/.webp";
 import nipunG from "../assets/Teamfc/.webp";
 import anshuK from "../assets/Teamfc/.jpg";
