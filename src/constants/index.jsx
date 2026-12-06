@@ -350,7 +350,7 @@ export const teamData = [
         name: "Anshika Gandhi",
         position: "Event Lead",
         image: anshikaG,
-        linkedin: "https://www.linkedin.com/in/anshika-gandhi-439a9a270/":,
+        linkedin: "https://www.linkedin.com/in/anshika-gandhi-439a9a270/",
         instagram: "https://www.instagram.com/_anshika__89?lqvp=NHIyNm56czJuaDk2",
       },
     ],
@@ -518,7 +518,6 @@ export const CONTACT_DATA = {
       designation: "Joint President",
       number: "+917390039996",
     },
-    
   email: "financeclub@bitmesra.ac.in",
   formFields: [
     { type: "text", name: "Name", placeholder: "Your Name" },
