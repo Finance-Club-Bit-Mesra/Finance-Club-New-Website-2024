@@ -518,6 +518,8 @@ export const CONTACT_DATA = {
       designation: "Joint President",
       number: "+917390039996",
     },
+    ],
+    
   email: "financeclub@bitmesra.ac.in",
   formFields: [
     { type: "text", name: "Name", placeholder: "Your Name" },
