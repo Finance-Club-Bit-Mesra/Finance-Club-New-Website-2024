@@ -18,33 +18,33 @@ import shruti from "../assets/Teamfc/Shruti_Kumari.jpg";
 import shubhR from "../assets/Teamfc/Shubh_Raj.jpg";
 import tashi from "../assets/Teamfc/Tashi.png";
 import sudhanshu from "../assets/Teamfc/Sudhanshu.jpg";
-import abhinavP from "../assets/Teamfc/.webp";
-import sarthakG from "../assets/Teamfc/.webp";
-import nipunG from "../assets/Teamfc/.webp";
-import anshuK from "../assets/Teamfc/.jpg";
-import adwitA from "../assets/Teamfc/.webp";
-import tirthP from "../assets/Teamfc/.webp";
-import rishitK from "../assets/Teamfc/.webp";
-import avniK from "../assets/Teamfc/.jpg";
-import aditiS from "../assets/Teamfc/.webp";
-import gurkiratS from "../assets/Teamfc/.webp";
-import uditanshuK from "../assets/Teamfc/.webp";
-import sumitR from "../assets/Teamfc/.webp";
-import pranabK from "../assets/Teamfc/.jpg";
-import anshikaG from "../assets/Teamfc/.jpg";
-import kanakA from "../assets/Teamfc/.jpg";
-import anandS from "../assets/Teamfc/.jpg";
-import anshumanK from "../assets/Teamfc/.jpg";
-import ayushmaanS from "../assets/Teamfc/.jpg";
-import vedantP from "../assets/Teamfc/.jpg";
-import vedS from "../assets/Teamfc/.jpg";
-import arjunK from "../assets/Teamfc/.jpg";
-import rishuK from "../assets/Teamfc/.jpg";
-import qamareenF from "../assets/Teamfc/.jpg";
-import akshit from "../assets/Teamfc/.jpg";
-import dikshitaP from "../assets/Teamfc/.jpg";
-import pranavP from "../assets/Teamfc/.jpg";
-import anshuKT from "../assets/Teamfc/.jpg";
+import abhinavP from "../assets/Teamfc/Abhinav_Pandey.webp";
+import sarthakG from "../assets/Teamfc/Sarthak_Gaware.webp";
+import nipunG from "../assets/Teamfc/Nipun_Giyal.webp";
+import anshuK from "../assets/Teamfc/Anshu_Kumar.jpg";
+import adwitA from "../assets/Teamfc/Adwit_Aum.webp";
+import tirthP from "../assets/Teamfc/Tirth_Patel.webp";
+import rishitK from "../assets/Teamfc/Rishit_Kulshrestha.webp";
+import avniK from "../assets/Teamfc/Avni_Kalawatia.jpg";
+import aditiS from "../assets/Teamfc/Aditi_Sinha.webp";
+import gurkiratS from "../assets/Teamfc/Gurkirat_Singh.webp";
+import uditanshuK from "../assets/Teamfc/Uditanshu_Kumar.webp";
+import sumitR from "../assets/Teamfc/Sumit_Rathode.webp";
+import pranabK from "../assets/Teamfc/Pranab_Kumar.jpg";
+import anshikaG from "../assets/Teamfc/Anshika_Gandhi.jpg";
+import kanakA from "../assets/Teamfc/Kanak_Arya.jpg";
+import anandS from "../assets/Teamfc/Anand_Shivam.jpg";
+import anshumanK from "../assets/Teamfc/Kumar_Anshuman.jpg";
+import ayushmaanS from "../assets/Teamfc/Ayushmaan_Sinha.jpg";
+import vedantP from "../assets/Teamfc/Vedant_Pasari.jpg";
+import vedS from "../assets/Teamfc/Ved_Sharama.jpg";
+import arjunK from "../assets/Teamfc/Arjun_Kumar.jpg";
+import rishuK from "../assets/Teamfc/Rishu_Kumar.jpg";
+import qamareenF from "../assets/Teamfc/Qamareen_Fatima.jpg";
+import akshit from "../assets/Teamfc/Akshit.jpg";
+import dikshitaP from "../assets/Teamfc/Dikshita_Patra.jpg";
+import pranavP from "../assets/Teamfc/Pranav_Priyadarshi.jpg";
+import anshuKT from "../assets/Teamfc/Anshu_Kumar_Tiwari.jpg";
 
 export const teamData = [
   {
@@ -533,3 +533,5 @@ export const CONTACT_DATA = {
     { link: "https://instagram.com", icon: "<FaInstagram />" },
   ],
 };
+
+ 
