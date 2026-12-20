@@ -16,35 +16,40 @@ import himanshu from "../assets/Teamfc/Himanshu_Kumar.jpg";
 import shrishtiM from "../assets/Teamfc/Shrishti.jpg";
 import shruti from "../assets/Teamfc/Shruti_Kumari.jpg";
 import shubhR from "../assets/Teamfc/Shubh_Raj.jpg";
-import tashi from "../assets/Teamfc/Tashi.png";
-import sudhanshu from "../assets/Teamfc/Sudhanshu.jpg";
-import abhinavP from "../assets/Teamfc/Abhinav_Pandey.webp";
-import sarthakG from "../assets/Teamfc/Sarthak_Gaware.webp";
-import nipunG from "../assets/Teamfc/Nipun_Giyal.webp";
-import anshuK from "../assets/Teamfc/Anshu_Kumar.jpg";
-import adwitA from "../assets/Teamfc/Adwit_Aum.webp";
-import tirthP from "../assets/Teamfc/Tirth_Patel.webp";
-import rishitK from "../assets/Teamfc/Rishit_Kulshrestha.webp";
-import avniK from "../assets/Teamfc/Avni_Kalawatia.jpg";
-import aditiS from "../assets/Teamfc/Aditi_Sinha.webp";
-import gurkiratS from "../assets/Teamfc/Gurkirat_Singh.webp";
-import uditanshuK from "../assets/Teamfc/Uditanshu_Kumar.webp";
-import sumitR from "../assets/Teamfc/Sumit_Rathode.webp";
-import pranabK from "../assets/Teamfc/Pranab_Kumar.jpg";
+import tashi from "../assets/Teamfc/tashi_nayak.png";
+import sudhanshu from "../assets/Teamfc/sudhanshu.jpg";
+import abhinavP from "../assets/Teamfc/Abhinav_Pandey.png";
+import sarthakG from "../assets/Teamfc/Sarthak_Gaware.jpg";
+import anshuKt from "../assets/Teamfc/Anshu_Kumar_t.jpg";
+import adwitA from "../assets/Teamfc/Adwit_Aum.png";
+import tirthP from "../assets/Teamfc/Tirth_Patel.jpg";
+import rishitK from "../assets/Teamfc/Rishit_Kulshreshtha.jpg";
+import avniK from "../assets/Teamfc/Avni_Kalawatia.png";
+import aditiS from "../assets/Teamfc/Aditi_Sinha.png";
+import gurkiratS from "../assets/Teamfc/Gurkirat_Singh.png";
+import uditanshuK from "../assets/Teamfc/Uditanshu_Kumar.jpg";
+import sumitR from "../assets/Teamfc/Sumit_Rathore.png";
 import anshikaG from "../assets/Teamfc/Anshika_Gandhi.jpg";
 import kanakA from "../assets/Teamfc/Kanak_Arya.jpg";
-import anandS from "../assets/Teamfc/Anand_Shivam.jpg";
-import anshumanK from "../assets/Teamfc/Kumar_Anshuman.jpg";
-import ayushmaanS from "../assets/Teamfc/Ayushmaan_Sinha.jpg";
-import vedantP from "../assets/Teamfc/Vedant_Pasari.jpg";
-import vedS from "../assets/Teamfc/Ved_Sharama.jpg";
-import arjunK from "../assets/Teamfc/Arjun_Kumar.jpg";
+import anandS from "../assets/Teamfc/Anand_Shivam.png";
+import ayushmaanS from "../assets/Teamfc/Ayushmaan_Sinha.png";
+import vedS from "../assets/Teamfc/Ved_Sharma.jpg";
+import arjunK from "../assets/Teamfc/Arjun_Kumar.png";
 import rishuK from "../assets/Teamfc/Rishu_Kumar.jpg";
-import qamareenF from "../assets/Teamfc/Qamareen_Fatima.jpg";
-import akshit from "../assets/Teamfc/Akshit.jpg";
-import dikshitaP from "../assets/Teamfc/Dikshita_Patra.jpg";
+import akshit from "../assets/Teamfc/Akshit.png";
 import pranavP from "../assets/Teamfc/Pranav_Priyadarshi.jpg";
-import anshuKT from "../assets/Teamfc/Anshu_Kumar_Tiwari.jpg";
+import pranabkr from "../assets/Teamfc/Pranab_Kumar.jpg";
+import vedantp from "../assets/Teamfc/Vedant_Pasari.png";
+import kanshuman from "../assets/Teamfc/Kumar_Anshuman.png";
+import qfatima from "../assets/Teamfc/Q_Fatima.png";
+import nipun from "../assets/Teamfc/nipun.png";
+import dikshitap from "../assets/Teamfc/dikshita_patra.png";
+import anshuk from "../assets/Teamfc/anshuk.png";
+
+import { createMissingAssetDataUri } from "../utils/missingAsset";
+
+const teamPlaceholder = (name) =>
+  createMissingAssetDataUri(`${name.replace(/\s+/g, "_")}.webp`);
 
 export const teamData = [
   {
@@ -60,7 +65,7 @@ export const teamData = [
   {
     title: "Executive Team",
     members: [
-        {
+      {
         name: "Piyush Pratap Singh",
         position: "President",
         image: piyush,
@@ -68,90 +73,90 @@ export const teamData = [
           "https://www.linkedin.com/in/pps-bitmesra-k23/overlay/background-image/",
         instagram: "https://www.instagram.com/piyush.p.s/",
       },
-     {
+      {
         name: "Pushkar Kumar",
         position: "Joint President",
         image: pushkar,
         linkedin: "https://www.linkedin.com/in/pushkar-kumar-66309822a/",
         instagram: "https://www.instagram.com/pushkar_k172/",
       },
-       {
+      {
         name: "Yash Paliwal",
         position: "Joint President",
         image: yash,
         instagram: "https://www.instagram.com/yashhhh___1105/",
       },
-       {
+      {
         name: "Priyanka Singh",
         position: "Vice President",
         image: priyanka,
         linkedin: "https://www.linkedin.com/in/priyanka-singh-29b452295/",
         instagram: "https://www.instagram.com/_singhpriyanka12/",
       },
-       {
+      {
         name: "Samyak Jain",
         position: "Vice President",
         image: samyak,
         instagram: "https://www.instagram.com/__samyakjain.__/",
         linkedin: "https://www.linkedin.com/in/samyak-jain-6266992504-/",
       },
-        {
+      {
         name: "Pratik Singh",
         position: "Vice President",
         image: pratik,
         linkedin: "https://www.linkedin.com/in/pratik-singh-bb3859316/",
         instagram: "https://www.instagram.com/_pratik_singh_31/",
       },
-       {
+      {
         name: "Abhinav Pandey",
         position: "General Secretary",
         image: abhinavP,
         linkedin: "https://www.linkedin.com/in/abhinav-pandey-93b4012b9/",
         instagram: "https://www.instagram.com/autistic.abhi05?fqnt=OG93anphMWh5MmRv",
       },
-       {
+      {
         name: "Sarthak Gaware",
         position: "General Secretary",
         image: sarthakG,
         linkedin: "https://www.linkedin.com/in/sarthak-gaware-76385927b/",
         instagram: "https://www.instagram.com/sarthak_gaware2006?hvrq=MXVlMmthNDVkcW8xdA==",
       },
-       {
-        name: "Nipun Giyal",
-        position: "Joint Secretary",
-        image: nipunG,
-        linkedin: "",
-        instagram: "https://www.instagram.com/nipun_gl?avpt=MWlqNDFmbHpmODhtaA==",
-      },
-       {
+      {
         name: "Anshu Kumar",
         position: "Joint Secretary",
-        image: anshuK,
+        image: anshuk,
         linkedin: "",
         instagram: "https://www.instagram.com/ronny_18th?cnvx=MXg5enN4djlob2t3MQ==",
       },
-       {
+      {
+        name: "Nipun Goyal",
+        position: "Joint Secretary",
+        image: nipun,
+        linkedin: "",
+        instagram: "https://www.instagram.com/nipun_gl?avpt=MWlqNDFmbHpmODhtaA==",
+      },
+      {
         name: "Adwit Aum",
         position: "Treasurer",
         image: adwitA,
         linkedin: "https://www.linkedin.com/in/adwitaum/",
         instagram: "https://www.instagram.com/adwitaum?dmpr=NGhvOTNkNHpxb2N2",
       },
-       {
+      {
         name: "Tirth Patel",
         position: "Treasurer",
         image: tirthP,
         linkedin: "https://www.linkedin.com/in/tirthp1356/",
         instagram: "https://www.instagram.com/tirth.p1?lqvp=MWRzNmJlNzAxemNsaw==",
       },
-       {
-        name: "Rishit Kulshrestha",
+      {
+        name: "Rishit Kulshreshtha",
         position: "Joint Treasurer",
         image: rishitK,
         linkedin: "https://www.linkedin.com/in/rishitk/",
         instagram: "",
       },
-       {
+      {
         name: "Avni Kalawatia",
         position: "Joint Treasurer",
         image: avniK,
@@ -160,57 +165,57 @@ export const teamData = [
       },
       {
         name: "Aditi Sinha",
-        position: "Operations Director",
+        position: "Director (Operations)",
         image: aditiS,
         linkedin: "",
         instagram: "",
       },
       {
         name: "Gurkirat Singh",
-        position: "Trading & Investment Director",
+        position: "Director (Trading & Investment)",
         image: gurkiratS,
         linkedin: "https://www.linkedin.com/in/gurkirat-singh-b3a065267/",
         instagram: "https://www.instagram.com/gurkirat_singh_79799?dmpr=djBjNjlmODNmMzYy",
       },
       {
         name: "Uditanshu Kumar",
-        position: "Logistics Director",
+        position: "Director (Logistics)",
         image: uditanshuK,
         linkedin: "https://www.linkedin.com/in/uditanshu-kumar-2b091227a/",
         instagram: "https://www.instagram.com/uditanshu03?bqrl=MXd5NzljbzR5NTFkZQ==",
       },
       {
-        name: "Sumit Rathode",
-        position: "Sponsership Director",
+        name: "Sumit Rathore",
+        position: "Director (Sponsorship)",
         image: sumitR,
         linkedin: "https://www.linkedin.com/in/sumit-rathore-ab1183305/",
         instagram: "https://www.instagram.com/sumit_rathore0808?jplx=MXZ3ZmduZnRmZm91eQ==",
       },
-     {
+      {
         name: "Akshit",
         position: "Executive Member",
         image: akshit,
         linkedin: "https://www.linkedin.com/in/akshit-punia-00152b33b/",
         instagram: "https://www.instagram.com/_akshit09_?gwpx=MWJnd3N2ajlpd3h3cw==",
       },
-   {
+      {
         name: "Dikshita Patra",
         position: "Executive Member",
-        image: dikshitaP,
+        image: dikshitap,
         linkedin: "https://www.linkedin.com/in/dixa-p/",
         instagram: "",
       },
-   {
+      {
         name: "Pranav Priyadarshi",
         position: "Executive Member",
         image: pranavP,
         linkedin: "https://www.linkedin.com/in/pranav0997/",
         instagram: "",
       },
-   {
+      {
         name: "Anshu Kumar Tiwari",
         position: "Executive Member",
-        image: anshuKT,
+        image: anshuKt,
         linkedin: "",
         instagram: "",
       },
@@ -219,7 +224,7 @@ export const teamData = [
   {
     title: "Web Team",
     members: [
-       {
+      {
         name: "Shubh Raj",
         position: "Web Head",
         image: shubhR,
@@ -227,15 +232,15 @@ export const teamData = [
         instagram: "https://www.instagram.com/shubh.raj62?lqvp=djJ4b3QxaGQ0Y3py",
       },
       {
-        name: "Ved Sharama",
-        position: "Web/ML Lead",
+        name: "Ved Sharma",
+        position: "Web / ML Lead",
         image: vedS,
         linkedin: "https://www.linkedin.com/in/ved-sharma-a98a4832b/",
         instagram: "",
       },
       {
         name: "Arjun Kumar",
-        position: "Web/ML Lead",
+        position: "Web / ML Lead",
         image: arjunK,
         linkedin: "https://www.linkedin.com/in/arjun-kumar-39609133b/",
         instagram: "https://www.instagram.com/arjunaditya6800?avpt=YzdwdWdta2M2dXM1",
@@ -257,9 +262,9 @@ export const teamData = [
   {
     title: "Outreach Team",
     members: [
-     {
+      {
         name: "Sudhanshu Kumar",
-        position: "Event Head",
+        position: "Sponsorship & Outreach Head",
         image: sudhanshu,
         linkedin: "https://www.linkedin.com/in/sudhanshu-kumar-a3ba18281/",
         instagram: "https://www.instagram.com/k_sudhanshu04/",
@@ -274,7 +279,7 @@ export const teamData = [
       {
         name: "Vedant Pasari",
         position: "Outreach Lead",
-        image: vedantP,
+        image: vedantp,
         linkedin: "https://www.linkedin.com/in/vedant-pasari-505113318/",
         instagram: "https://www.instagram.com/vedant.pasari?gwpx=Z21lbTJpcGRwMDcw",
       },
@@ -285,7 +290,7 @@ export const teamData = [
     members: [
       {
         name: "Sudhanshu Kumar",
-        position: "Event Head",
+        position: "Sponsorship & Outreach Head",
         image: sudhanshu,
         linkedin: "https://www.linkedin.com/in/sudhanshu-kumar-a3ba18281/",
         instagram: "https://www.instagram.com/k_sudhanshu04/",
@@ -308,26 +313,26 @@ export const teamData = [
         image: kanakA,
         linkedin: "https://www.linkedin.com/in/kanakarya14/",
         instagram: "https://www.instagram.com/kanakarya_14?knvt=YzNpazMzcmR2bG44",
-      },  
-       {
+      },
+      {
         name: "Anand Shivam",
         position: "Design Lead",
         image: anandS,
         linkedin: "https://www.linkedin.com/in/anand-shivam-387aa0303/",
         instagram: "https://www.instagram.com/iq.anand?knvt=dWZtMHB3dm02bmlx",
-      },  
+      },
     ],
   },
   {
     title: "Resource & Publicity Team",
     members: [
-       {
+      {
         name: "Tashi Nayak",
-        position: "Social Media Head",
+        position: "Media & Publicity Head",
         image: tashi,
         instagram: "https://www.instagram.com/tashi_nayak/",
         linkedin: "https://www.linkedin.com/in/tashi-900227301/",
-      },   
+      },
     ],
   },
   {
@@ -335,57 +340,57 @@ export const teamData = [
     members: [
       {
         name: "Shruti Kumari",
-        position: "Event Head",
+        position: "Events Head",
         image: shruti,
         linkedin: "https://www.linkedin.com/in/shruti-kumari-627198298/",
         instagram: "https://www.instagram.com/oddly_typical/",
       },
-       {
+      {
         name: "Pranab Kumar",
-        position: "Event Lead",
-        image: pranabK,
+        position: "Events Lead",
+        image: pranabkr,
         instagram: "https://www.instagram.com/_anshika__89?lqvp=NHIyNm56czJuaDk2",
       },
-        {
+      {
         name: "Anshika Gandhi",
-        position: "Event Lead",
+        position: "Events Lead",
         image: anshikaG,
         linkedin: "https://www.linkedin.com/in/anshika-gandhi-439a9a270/",
         instagram: "https://www.instagram.com/_anshika__89?lqvp=NHIyNm56czJuaDk2",
       },
     ],
   },
-    {
+  {
     title: "Social Media Team",
     members: [
       {
         name: "Rishu Kumar",
-        position: "Event Lead",
+        position: "Social Media Lead",
         image: rishuK,
         linkedin: "https://www.linkedin.com/in/rishu-kumar-ai/",
         instagram: "https://www.instagram.com/rishukragg?cnvx=M3MzOTBxbHM5ZDg2",
       },
-       {
-        name: "qamareen Fatima",
-        position: "Event Lead",
-        image: qamareenF,
+      {
+        name: "Qamareen Fatima",
+        position: "Social Media Lead",
+        image: qfatima,
         linkedin: "https://www.linkedin.com/in/qamareen-fatima/",
         instagram: "https://www.instagram.com/qammy._.fatima?cnvx=bmMzaWg0NWxiOXJx",
       },
     ],
-   },
-   {
+  },
+  {
     title: "Video Team",
     members: [
       {
         name: "Kumar Anshuman",
-        position: "Event Lead",
-        image: anshumanK,
+        position: "Video Lead",
+        image: kanshuman,
         linkedin: "https://www.linkedin.com/in/anshuman-choudhary-7851a8350/",
         instagram: "https://www.instagram.com/_anshuman_choudhary?dmpr=MTJ1Njd1cTJrd3J3eg==",
       },
-      ],
-   },
+    ],
+  },
 ];
 
 export const TESTIMONIALS = {
