@@ -59,6 +59,7 @@ export default function Hero() {
               width={160}
               height={160}
               alt="Piggybank"
+              draggable={false}
               className="top-1/3 absolute left-1/3 sm:block md:hidden "
               style={{
                 rotate: 0,
@@ -101,6 +102,7 @@ export default function Hero() {
                 <img
                   src={ArrowIcon}
                   alt="Arrow"
+                  draggable={false}
                   className="h-5 w-5 transform transition-transform duration-300 ease-in-out group-hover:translate-x-1"
                 />
               </button>
@@ -112,6 +114,7 @@ export default function Hero() {
             <motion.img
               src={bitcoin}
               alt="Bitcoin"
+              draggable={false}
               className="absolute h-auto w-[70%] max-w-[300px] md:max-w-none md:h-[92%] md:w-auto left-32 top-12"
               loading="lazy"
               animate={{
@@ -129,6 +132,7 @@ export default function Hero() {
               width={200}
               height={200}
               alt="Piggybank"
+              draggable={false}
               className="top-20 absolute -left-8"
               loading="lazy"
               style={{
@@ -140,6 +144,7 @@ export default function Hero() {
               src={dollar}
               width={200}
               alt="Dollar"
+              draggable={false}
               className="absolute -bottom-8 -left-24 rotate-[30deg]"
               loading="lazy"
               style={{

@@ -58,6 +58,7 @@ const About = () => {
           <motion.img
             src={BIT}
             alt="BIT"
+            draggable={false}
             className="mt-0 w-[60%] mx-auto z-10"  
             loading="lazy"
             style={{
@@ -69,6 +70,7 @@ const About = () => {
           <motion.img
             src={piggy}
             alt="Piggy"
+            draggable={false}
             height={262}
             width={262}
             className="hidden md:block absolute -right-24 -top-64 z-[-1]"
@@ -80,6 +82,7 @@ const About = () => {
           <motion.img
             src={money}
             alt="money"
+            draggable={false}
             height={300}
             width={300}
             className="hidden md:block absolute -right-20 bottom-52 opacity-75 z-[-1]"  
@@ -92,6 +95,7 @@ const About = () => {
           <motion.img
             src={btc}
             alt="bitcoin"
+            draggable={false}
             height={248}
             width={248}
             className="hidden md:block absolute bottom-20 -left-16 z-[-1]"  
@@ -103,6 +107,7 @@ const About = () => {
           <motion.img
             src={card}
             alt="finance"
+            draggable={false}
             height={256}
             width={256}
             className="hidden md:block absolute -top-48 -left-10 opacity-80 z-[-1]"  

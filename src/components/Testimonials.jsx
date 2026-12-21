@@ -82,6 +82,7 @@ const Testimonials = () => {
                       <img
                         src={testimonialData[currentIndex].imageSrc}
                         alt={testimonialData[currentIndex].name}
+                        draggable={false}
                         className="w-full h-full object-cover"
                       />
                     </div>

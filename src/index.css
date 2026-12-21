@@ -50,3 +50,9 @@
     background-color: var(--background-color);
     font-family: var(--font-family);
 }
+
+.home-page img {
+    -webkit-user-drag: none;
+    user-select: none;
+    -webkit-user-select: none;
+}

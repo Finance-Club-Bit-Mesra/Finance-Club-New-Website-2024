@@ -10,7 +10,7 @@ import Speaker from '../components/Speaker'
 
 const Home = () => {
   return (
-    <main>
+    <main className="home-page">
       <Hero/>
       <About/>
       <Services/>

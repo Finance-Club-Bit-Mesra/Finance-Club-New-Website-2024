@@ -99,6 +99,7 @@ const Speaker = () => {
                 <img
                   src={speaker.image}
                   alt={speaker.name}
+                  draggable={false}
                   className="w-full h-full object-cover"
                 />
               </div>

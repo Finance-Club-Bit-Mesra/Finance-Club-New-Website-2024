@@ -99,7 +99,7 @@ export function ScrollingCarousel() {
                 transition: 'transform 1s ease-out',
               }}
             >
-              <img src={src} alt={`Carousel item ${imageIndex + 1}`} className="w-full object-cover" />
+              <img src={src} alt={`Carousel item ${imageIndex + 1}`} draggable={false} className="w-full object-cover" />
             </div>
           ))}
         </div>
